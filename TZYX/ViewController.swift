@@ -164,6 +164,7 @@ class ViewController: UIViewController {
                 register[1] = register[2]
                 register[2] = register[3]
                 newInput = true
+                valuePushed = false
                 updateDisplay()
             }
             else {
@@ -194,6 +195,7 @@ class ViewController: UIViewController {
             register[1] = register[2]
             register[2] = register[3]
             newInput = true
+            valuePushed = false
             updateDisplay()
         }
     }
@@ -207,6 +209,7 @@ class ViewController: UIViewController {
             register[0] = 1 / register[0]
             inputString = String(format: getStringFormat(register[0]), register[0])
             newInput = true
+            valuePushed = false
             updateDisplay()
         }
         else {
